@@ -141,10 +141,21 @@
   ],
   "repo_list": [
     {
+      "name": "calorie-tracker-updates",
+      "description": "Calorie Tracker Android preview builds and release notes. APK-only distribution; application source and user data are not hosted here.",
+      "created": "2026-09-22",
+      "pushed": "2026-12-04",
+      "stars": 0,
+      "language": "",
+      "commits": 2,
+      "region": "FOUNDATIONS",
+      "scratch": false
+    },
+    {
       "name": "muhid-qaiser",
       "description": "",
       "created": "2026-08-27",
-      "pushed": "2026-12-03",
+      "pushed": "2026-12-04",
       "stars": 0,
       "language": "Python",
       "commits": 88,
@@ -159,17 +170,6 @@
       "stars": 0,
       "language": "TypeScript",
       "commits": 13,
-      "region": "FOUNDATIONS",
-      "scratch": false
-    },
-    {
-      "name": "calorie-tracker-updates",
-      "description": "Calorie Tracker Android preview builds and release notes. APK-only distribution; application source and user data are not hosted here.",
-      "created": "2026-09-22",
-      "pushed": "2026-10-16",
-      "stars": 0,
-      "language": "",
-      "commits": 2,
       "region": "FOUNDATIONS",
       "scratch": false
     },
